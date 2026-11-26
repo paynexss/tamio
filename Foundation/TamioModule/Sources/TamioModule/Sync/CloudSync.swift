@@ -4,10 +4,8 @@
 //
 //  Keeps the servers, identities, snippets, port forwards, known hosts and
 //  settings of this device and of the user's other devices the same, and their agent
-//  activity together, through iCloud, sealed under a passphrase only the
-//  devices know. It is on unless the user turns it off, so what agents did on
-//  each server is not lost with a Mac: the passphrase is the one another
-//  device shared in iCloud Keychain, or one Tamio makes and shares there.
+//  activity together, through iCloud or Cloudflare R2, sealed under a passphrase
+//  only the devices know.
 //
 
 import Combine
@@ -28,15 +26,17 @@ public final class CloudSync: ObservableObject {
         case unavailable(String)
         case syncing
         case synced(Date)
-        /// This device's passphrase does not open what is in iCloud.
+        /// This device's passphrase does not open what is stored remotely.
         case locked
-        /// What is in iCloud cannot be read at all.
+        /// What is stored remotely cannot be read at all.
         case unreadable
         case failed(String)
     }
 
     @Published public private(set) var status: Status = .off
     @Published public private(set) var isOn: Bool
+    @Published public private(set) var backend: SyncBackend
+    @Published public private(set) var r2Config: R2SyncConfig
 
     @Published public var syncsServers: Bool {
         didSet {
@@ -90,13 +90,11 @@ public final class CloudSync: ObservableObject {
         return transport.problem
     }
 
-    /// Whether iCloud already holds data, from this or another device.
-    public var hasStoredData: Bool { transport.read() != nil }
-
     public static let minimumPassphraseLength = 8
 
     private enum Key {
         static let on = "sb.moe.tamio.sync.enabled"
+        static let backend = "sb.moe.tamio.sync.backend"
         static let servers = "sb.moe.tamio.sync.servers"
         static let identities = "sb.moe.tamio.sync.identities"
         static let snippets = "sb.moe.tamio.sync.snippets"
@@ -116,8 +114,11 @@ public final class CloudSync: ObservableObject {
     }
 
     private let store = TamioStore.shared
-    private let defaults = UserDefaults.standard
-    private let transport: SyncTransport
+    private let defaults: UserDefaults
+    private let transportBuilder: (SyncBackend, R2SyncConfig) -> any SyncTransport
+    private let pbkdf2Rounds: Int
+    private let minimumPBKDF2Rounds: Int
+    private var transport: any SyncTransport
     private var passphrase: String?
     private var state = SyncState() {
         didSet {
@@ -134,14 +135,48 @@ public final class CloudSync: ObservableObject {
     /// Counts the changes to what a round reads, to tell a round that was
     /// overtaken by one.
     private var generation = 0
+    /// Incremented whenever sync is turned off or the backend changes so in-flight
+    /// async tasks from an earlier session never apply stale results.
+    private var sessionID = 0
     private var observers: Set<AnyCancellable> = []
 
-    private init() {
+    convenience init() {
+        self.init(defaults: .standard, transportBuilder: nil)
+    }
+
+    init(
+        defaults: UserDefaults,
+        transportBuilder: ((SyncBackend, R2SyncConfig) -> any SyncTransport)? = nil,
+        rounds: Int = SyncCipher.rounds,
+        minimumRounds: Int = SyncCipher.minimumRounds
+    ) {
+        self.defaults = defaults
+        self.pbkdf2Rounds = rounds
+        self.minimumPBKDF2Rounds = minimumRounds
+        let resolvedBuilder: (SyncBackend, R2SyncConfig) -> any SyncTransport = transportBuilder ?? { backend, config in
+            #if DEBUG
+                if ProcessInfo.processInfo.environment["TAMIO_SYNC_LOCAL"] != nil {
+                    return LocalTransport()
+                }
+            #endif
+            switch backend {
+            case .iCloud:
+                return CloudKeyValueTransport()
+            case .cloudflareR2:
+                return R2SyncTransport(config: config)
+            }
+        }
+        self.transportBuilder = resolvedBuilder
+
         defaults.register(defaults: [
             Key.servers: true, Key.identities: true, Key.snippets: true,
             Key.portForwards: true, Key.knownHosts: true, Key.activity: true,
             Key.settings: true,
         ])
+        let savedBackend = defaults.string(forKey: Key.backend).flatMap(SyncBackend.init(rawValue:)) ?? .iCloud
+        let savedR2Config = store.readEncryptedDefault(from: .r2SyncConfig, R2SyncConfig()) ?? R2SyncConfig()
+        backend = savedBackend
+        r2Config = savedR2Config
         isOn = defaults.bool(forKey: Key.on)
         syncsServers = defaults.bool(forKey: Key.servers)
         syncsIdentities = defaults.bool(forKey: Key.identities)
@@ -150,15 +185,7 @@ public final class CloudSync: ObservableObject {
         syncsKnownHosts = defaults.bool(forKey: Key.knownHosts)
         syncsActivity = defaults.bool(forKey: Key.activity)
         syncsSettings = defaults.bool(forKey: Key.settings)
-        #if DEBUG
-            if ProcessInfo.processInfo.environment["TAMIO_SYNC_LOCAL"] != nil {
-                transport = LocalTransport()
-            } else {
-                transport = CloudKeyValueTransport()
-            }
-        #else
-            transport = CloudKeyValueTransport()
-        #endif
+        transport = resolvedBuilder(savedBackend, savedR2Config)
         passphrase = store.readEncryptedDefault(from: .syncPassphrase, Secret(passphrase: ""))?.passphrase
         if let saved = store.readEncryptedDefault(from: .syncState, SyncState()) { state = saved }
     }
@@ -168,16 +195,8 @@ public final class CloudSync: ObservableObject {
     public func start() {
         guard !started else { return }
         started = true
-        transport.changed = { [weak self] in
-            guard let self else { return }
-            if !adoptSharedPassphrase() {
-                turnOnByDefault()
-                sync()
-            }
-        }
-        // Asks iCloud for what it has, well before Settings asks whether
-        // there is anything.
-        _ = transport.read()
+        bindTransport()
+
         // Whatever sync carries, changed here.
         let changes = Publishers.MergeMany(
             store.$machineGroup.dropFirst().map { _ in () }.eraseToAnyPublisher(),
@@ -232,9 +251,94 @@ public final class CloudSync: ObservableObject {
                 return
             }
         #endif
-        if adoptSharedPassphrase() { return }
-        turnOnByDefault()
-        sync()
+
+        if isOn {
+            transport.startObservingRemoteChanges()
+            sync()
+            return
+        }
+        guard transport.autoEnablesByDefault else { return }
+        let startSession = sessionID
+        Task { [weak self] in
+            guard let self, self.sessionID == startSession else { return }
+            _ = try? await self.transport.hasStoredData()
+            guard self.sessionID == startSession else { return }
+            if await self.adoptSharedPassphrase() { return }
+            await self.turnOnByDefault()
+            self.sync()
+        }
+    }
+
+    private func bindTransport() {
+        transport.changed = { [weak self] in
+            guard let self else { return }
+            let currentSession = self.sessionID
+            Task { [weak self] in
+                guard let self, self.sessionID == currentSession else { return }
+                if await self.adoptSharedPassphrase() { return }
+                await self.turnOnByDefault()
+                self.sync()
+            }
+        }
+    }
+
+    /// Switches between iCloud and Cloudflare R2, clearing local sync state
+    /// while preserving the saved R2 configuration.
+    public func selectBackend(_ newBackend: SyncBackend) {
+        guard newBackend != backend else { return }
+        transport.stopObservingRemoteChanges()
+        sessionID += 1
+        running = false
+        pending = false
+        replacesNext = false
+        isOn = false
+        defaults.set(false, forKey: Key.on)
+        defaults.set(true, forKey: Key.optedOut)
+        passphrase = nil
+        key = nil
+        store.removeDefault(.syncPassphrase)
+        state = SyncState()
+        store.removeDefault(.syncState)
+        generation += 1
+        status = .off
+
+        backend = newBackend
+        defaults.set(newBackend.rawValue, forKey: Key.backend)
+        transport = transportBuilder(newBackend, r2Config)
+        bindTransport()
+    }
+
+    /// Saves Cloudflare R2 credentials encrypted under Tamio's master key.
+    public func saveR2Config(_ config: R2SyncConfig) {
+        r2Config = config
+        store.storeEncryptedDefault(to: .r2SyncConfig, with: config)
+        store.flushPendingWrites()
+        if let r2 = transport as? R2SyncTransport {
+            r2.updateConfig(config)
+        }
+        if backend == .cloudflareR2, isOn {
+            if let problem {
+                status = .unavailable(problem)
+            } else {
+                sync()
+            }
+        }
+    }
+
+    public func testR2Connection(using config: R2SyncConfig? = nil) async throws -> R2ConnectionStatus {
+        let target = config ?? r2Config
+        if let validationProblem = target.validationProblem {
+            throw SyncTransportError.invalidConfiguration(validationProblem)
+        }
+        if config == nil || config == r2Config, let activeR2 = transport as? R2SyncTransport {
+            return try await activeR2.testConnection()
+        }
+        let probe = R2SyncTransport(config: target)
+        return try await probe.testConnection()
+    }
+
+    public func checkHasStoredData() async throws -> Bool {
+        try await transport.hasStoredData()
     }
 
     /// How long a first launch waits for iCloud to deliver what another
@@ -245,13 +349,15 @@ public final class CloudSync: ObservableObject {
     /// in iCloud Keychain it uses that one; when iCloud holds data under one
     /// that has not arrived, it waits for it; else it makes one, after giving
     /// iCloud time to deliver another device's.
-    private func turnOnByDefault() {
-        guard !isOn, problem == nil, !defaults.bool(forKey: Key.optedOut) else { return }
-        if let shared = SyncKeychain.read(), !shared.isEmpty {
+    private func turnOnByDefault() async {
+        guard !isOn, problem == nil, transport.autoEnablesByDefault, !defaults.bool(forKey: Key.optedOut) else { return }
+        if transport.supportsSharedPassphrase, let shared = SyncKeychain.read(), !shared.isEmpty {
             turnOn(passphrase: shared)
             return
         }
-        if hasStoredData {
+        let currentSession = sessionID
+        if (try? await transport.hasStoredData()) == true {
+            guard sessionID == currentSession, !isOn, problem == nil, !defaults.bool(forKey: Key.optedOut) else { return }
             // On, and locked until the passphrase arrives or is entered.
             isOn = true
             defaults.set(true, forKey: Key.on)
@@ -260,14 +366,16 @@ public final class CloudSync: ObservableObject {
         }
         Task { [weak self] in
             try? await Task.sleep(nanoseconds: Self.firstSyncWait)
-            guard let self, !isOn, problem == nil, !defaults.bool(forKey: Key.optedOut) else { return }
-            if adoptSharedPassphrase() { return }
-            if let shared = SyncKeychain.read(), !shared.isEmpty {
-                turnOn(passphrase: shared)
-            } else if hasStoredData {
-                turnOnByDefault()
+            guard let self, self.sessionID == currentSession, !self.isOn, self.problem == nil,
+                  self.transport.autoEnablesByDefault, !self.defaults.bool(forKey: Key.optedOut)
+            else { return }
+            if await self.adoptSharedPassphrase() { return }
+            if self.transport.supportsSharedPassphrase, let shared = SyncKeychain.read(), !shared.isEmpty {
+                self.turnOn(passphrase: shared)
+            } else if (try? await self.transport.hasStoredData()) == true {
+                await self.turnOnByDefault()
             } else {
-                turnOn(passphrase: Self.makePassphrase())
+                self.turnOn(passphrase: Self.makePassphrase())
             }
         }
     }
@@ -282,17 +390,20 @@ public final class CloudSync: ObservableObject {
         }.joined(separator: "-")
     }
 
-    /// The passphrase in use here, for the user to type on a device without
-    /// iCloud Keychain.
+    /// The passphrase in use here, for the user to type on another device.
     public var currentPassphrase: String? { passphrase }
 
     /// Turns sync on with the passphrase another device shared in iCloud
     /// Keychain, when iCloud holds data and the user has not turned sync off
     /// here. True when it did.
     @discardableResult
-    private func adoptSharedPassphrase() -> Bool {
-        guard !isOn, problem == nil, !defaults.bool(forKey: Key.optedOut),
-              hasStoredData, let shared = SyncKeychain.read(), !shared.isEmpty
+    private func adoptSharedPassphrase() async -> Bool {
+        guard !isOn, problem == nil, transport.supportsSharedPassphrase, !defaults.bool(forKey: Key.optedOut) else {
+            return false
+        }
+        guard (try? await transport.hasStoredData()) == true,
+              let shared = SyncKeychain.read(),
+              !shared.isEmpty
         else { return false }
         turnOn(passphrase: shared)
         return true
@@ -306,18 +417,26 @@ public final class CloudSync: ObservableObject {
         guard problem == nil else { return }
         defaults.set(false, forKey: Key.optedOut)
         set(passphrase: new)
+        transport.startObservingRemoteChanges()
         if !isOn {
             state = SyncState()
             isOn = true
             defaults.set(true, forKey: Key.on)
             generation += 1
-            if !hasStoredData {
-                // iCloud may not have delivered what another device stored
-                // yet; give it a moment before storing over it.
+            if transport.autoEnablesByDefault {
+                let currentSession = sessionID
                 status = .syncing
                 Task { [weak self] in
-                    try? await Task.sleep(nanoseconds: 3_000_000_000)
-                    self?.sync()
+                    guard let self else { return }
+                    let hasData = (try? await self.transport.hasStoredData()) ?? false
+                    guard self.sessionID == currentSession, self.isOn else { return }
+                    if !hasData {
+                        // iCloud may not have delivered what another device stored
+                        // yet; give it a moment before storing over it.
+                        try? await Task.sleep(nanoseconds: 3_000_000_000)
+                        guard self.sessionID == currentSession, self.isOn else { return }
+                    }
+                    self.sync()
                 }
                 return
             }
@@ -325,8 +444,13 @@ public final class CloudSync: ObservableObject {
         sync()
     }
 
-    /// Stops syncing here. What is in iCloud, and on this device, stays.
+    /// Stops syncing here. What is stored remotely, and on this device, stays.
     public func turnOff() {
+        transport.stopObservingRemoteChanges()
+        sessionID += 1
+        running = false
+        pending = false
+        replacesNext = false
         isOn = false
         defaults.set(false, forKey: Key.on)
         defaults.set(true, forKey: Key.optedOut)
@@ -339,7 +463,7 @@ public final class CloudSync: ObservableObject {
         status = .off
     }
 
-    /// Puts this device's data in place of what is in iCloud, sealed under
+    /// Puts this device's data in place of what is stored remotely, sealed under
     /// `passphrase` (or the current one). Other devices are then asked for it.
     public func replaceStoredData(passphrase new: String? = nil) {
         guard isOn else { return }
@@ -354,28 +478,44 @@ public final class CloudSync: ObservableObject {
         sync()
     }
 
-    /// Removes what is in iCloud and stops syncing here. A device that still
+    /// Removes what is stored remotely and stops syncing here. A device that still
     /// syncs will store its data again.
     public func deleteStoredData() {
-        do {
-            try transport.write(nil)
-        } catch {
-            debugPrint("CloudSync: failed to delete stored data: \(error.localizedDescription)")
-            // Staying on, with the failure showing: turning off would say
-            // the data is gone when it is not.
-            status = .failed(String(localized: "The data in iCloud could not be removed: \(error.localizedDescription)"))
-            return
+        let activeTransport = transport
+        let activeSession = sessionID
+        let currentBackend = backend
+        Task { [weak self] in
+            guard let self else { return }
+            do {
+                _ = try await activeTransport.write(nil, expectedVersion: nil)
+            } catch {
+                guard self.sessionID == activeSession else { return }
+                debugPrint("CloudSync: failed to delete stored data: \(error.localizedDescription)")
+                // Staying on, with the failure showing: turning off would say
+                // the data is gone when it is not.
+                if currentBackend == .iCloud {
+                    self.status = .failed(String(localized: "The data in iCloud could not be removed: \(error.localizedDescription)"))
+                } else {
+                    self.status = .failed(String(localized: "The data in Cloudflare R2 could not be removed: \(error.localizedDescription)"))
+                }
+                return
+            }
+            guard self.sessionID == activeSession else { return }
+            if activeTransport.supportsSharedPassphrase {
+                SyncKeychain.delete()
+            }
+            self.turnOff()
         }
-        SyncKeychain.delete()
-        turnOff()
     }
 
     private func set(passphrase new: String) {
         passphrase = new
         key = nil
         store.storeEncryptedDefault(to: .syncPassphrase, with: Secret(passphrase: new))
-        // The user's other devices find it in iCloud Keychain.
-        SyncKeychain.save(new)
+        // On iCloud, the user's other devices find it in iCloud Keychain.
+        if transport.supportsSharedPassphrase {
+            SyncKeychain.save(new)
+        }
     }
 
     // MARK: - Sync
@@ -389,7 +529,11 @@ public final class CloudSync: ObservableObject {
             status = .unavailable(problem)
             return
         }
-        if passphrase?.isEmpty ?? true, let shared = SyncKeychain.read(), !shared.isEmpty {
+        if transport.supportsSharedPassphrase,
+           passphrase?.isEmpty ?? true,
+           let shared = SyncKeychain.read(),
+           !shared.isEmpty
+        {
             set(passphrase: shared)
         }
         guard let passphrase, !passphrase.isEmpty else {
@@ -403,49 +547,139 @@ public final class CloudSync: ObservableObject {
         running = true
         if case .synced = status {} else { status = .syncing }
 
-        var input = SyncInput(
-            machines: store.machineGroup.machines,
-            identities: store.identityGroup.identities,
-            state: state,
-            passphrase: passphrase,
-            remote: transport.read(),
-            key: key
-        )
-        input.snippets = store.snippetGroup.snippets
-        input.portForwards = store.portForwardGroup.forwards
-        input.knownHosts = KnownHosts.shared.syncEntries()
-        input.preferences = readPreferences()
-        input.preferenceKeys = Set(preferences.map(\.key))
-        input.activity = AgentServer.shared.log.entries
-        input.activityClearedAt = AgentServer.shared.log.clearedAt
-        input.syncsMachines = syncsServers
-        input.syncsIdentities = syncsIdentities
-        input.syncsSnippets = syncsSnippets
-        input.syncsPortForwards = syncsPortForwards
-        input.syncsKnownHosts = syncsKnownHosts
-        input.syncsPreferences = syncsSettings
-        input.syncsActivity = syncsActivity
-        input.replacesRemote = replacesNext
-        replacesNext = false
+        let activeTransport = transport
+        let activeSession = sessionID
+        let maxAttempts = 3
 
-        let round = input
-        let read = generation
-        Task {
-            // Deriving a key takes a few hundred milliseconds.
-            let outcome = await Task.detached(priority: .utility) { SyncSession.run(round) }.value
-            if read == generation {
-                finish(outcome)
-            } else {
-                // Something was edited meanwhile: what the round worked out
-                // is about data that is gone.
-                replacesNext = replacesNext || round.replacesRemote
-                pending = true
+        Task { [weak self] in
+            guard let self else { return }
+            defer {
+                if self.sessionID == activeSession {
+                    self.running = false
+                    if self.pending {
+                        self.pending = false
+                        self.sync()
+                    }
+                }
             }
-            running = false
-            if pending {
-                pending = false
-                sync()
+
+            for attempt in 0 ..< maxAttempts {
+                guard self.sessionID == activeSession, self.isOn else { return }
+                guard let currentPassphrase = self.passphrase, !currentPassphrase.isEmpty else {
+                    self.status = .locked
+                    return
+                }
+
+                let snapshot: SyncRemoteSnapshot
+                do {
+                    snapshot = try await activeTransport.read()
+                } catch {
+                    guard self.sessionID == activeSession, self.isOn else { return }
+                    self.status = .failed(error.localizedDescription)
+                    return
+                }
+
+                guard self.sessionID == activeSession, self.isOn else { return }
+
+                var input = SyncInput(
+                    machines: self.store.machineGroup.machines,
+                    identities: self.store.identityGroup.identities,
+                    state: self.state,
+                    passphrase: currentPassphrase,
+                    remote: snapshot.data,
+                    key: self.key
+                )
+                input.snippets = self.store.snippetGroup.snippets
+                input.portForwards = self.store.portForwardGroup.forwards
+                input.knownHosts = KnownHosts.shared.syncEntries()
+                input.preferences = self.readPreferences()
+                input.preferenceKeys = Set(self.preferences.map(\.key))
+                input.activity = AgentServer.shared.log.entries
+                input.activityClearedAt = AgentServer.shared.log.clearedAt
+                input.syncsMachines = self.syncsServers
+                input.syncsIdentities = self.syncsIdentities
+                input.syncsSnippets = self.syncsSnippets
+                input.syncsPortForwards = self.syncsPortForwards
+                input.syncsKnownHosts = self.syncsKnownHosts
+                input.syncsPreferences = self.syncsSettings
+                input.syncsActivity = self.syncsActivity
+                input.replacesRemote = self.replacesNext
+                input.rounds = self.pbkdf2Rounds
+                input.minimumRounds = self.minimumPBKDF2Rounds
+                self.replacesNext = false
+
+                let round = input
+                let readGeneration = self.generation
+                // Deriving a key takes a few hundred milliseconds.
+                let outcome = await Task.detached(priority: .utility) { SyncSession.run(round) }.value
+
+                guard self.sessionID == activeSession, self.isOn else { return }
+                guard readGeneration == self.generation else {
+                    // Something was edited meanwhile: what the round worked out
+                    // is about data that is gone.
+                    self.replacesNext = self.replacesNext || round.replacesRemote
+                    self.pending = true
+                    return
+                }
+
+                switch outcome {
+                case .locked:
+                    // Changed on another device, which shared the new one.
+                    if activeTransport.supportsSharedPassphrase,
+                       let shared = SyncKeychain.read(),
+                       !shared.isEmpty,
+                       shared != self.passphrase
+                    {
+                        self.set(passphrase: shared)
+                        self.pending = true
+                        return
+                    }
+                    self.status = .locked
+                    return
+                case .unreadable:
+                    self.status = .unreadable
+                    return
+                case .newer:
+                    self.status = .failed(self.newerVersionMessage)
+                    return
+                case let .done(done):
+                    if let upload = done.upload {
+                        do {
+                            _ = try await activeTransport.write(upload, expectedVersion: snapshot.version)
+                        } catch SyncTransportError.conflict {
+                            guard self.sessionID == activeSession, self.isOn else { return }
+                            self.replacesNext = self.replacesNext || round.replacesRemote
+                            if attempt + 1 < maxAttempts {
+                                continue
+                            }
+                            self.status = .failed(SyncTransportError.conflict.localizedDescription)
+                            return
+                        } catch {
+                            guard self.sessionID == activeSession, self.isOn else { return }
+                            self.replacesNext = self.replacesNext || round.replacesRemote
+                            self.status = .failed(error.localizedDescription)
+                            return
+                        }
+                    }
+
+                    guard self.sessionID == activeSession, self.isOn else { return }
+                    guard readGeneration == self.generation else {
+                        self.pending = true
+                        return
+                    }
+                    self.applyDone(done)
+                    return
+                }
             }
+        }
+    }
+
+    private var newerVersionMessage: String {
+        switch backend {
+        case .iCloud:
+            return String(localized: "What is in iCloud was written by a newer version of Tamio. Update Tamio on this device.")
+        case .cloudflareR2:
+            return String(localized: "What is in Cloudflare R2 was written by a newer version of Tamio. Update Tamio on this device.")
         }
     }
 
@@ -463,96 +697,72 @@ public final class CloudSync: ObservableObject {
         return true
     }
 
-    private func finish(_ outcome: SyncOutcome) {
-        guard isOn else { return }
-        switch outcome {
-        case .locked:
-            // Changed on another device, which shared the new one.
-            if let shared = SyncKeychain.read(), !shared.isEmpty, shared != passphrase {
-                set(passphrase: shared)
-                sync()
-                return
-            }
-            status = .locked
-        case .unreadable:
-            status = .unreadable
-        case .newer:
-            status = .failed(String(localized: "What is in iCloud was written by a newer version of Tamio. Update Tamio on this device."))
-        case let .done(done):
-            key = done.key
-            if !done.machines.isEmpty {
-                var group = store.machineGroup
-                for change in done.machines {
-                    switch change {
-                    case let .put(machine): group.insert(machine)
-                    case let .remove(id): group.delete(id)
-                    }
-                }
-                store.machineGroup = group
-            }
-            if !done.identities.isEmpty {
-                var group = store.identityGroup
-                for change in done.identities {
-                    switch change {
-                    case let .put(identity): group.insert(identity)
-                    case let .remove(id): group.delete(id)
-                    }
-                }
-                store.identityGroup = group
-            }
-            if !done.snippets.isEmpty {
-                var group = store.snippetGroup
-                for change in done.snippets {
-                    switch change {
-                    case let .put(snippet): group.insert(snippet)
-                    case let .remove(id): group.delete(id)
-                    }
-                }
-                store.snippetGroup = group
-            }
-            if !done.portForwards.isEmpty {
-                var group = store.portForwardGroup
-                for change in done.portForwards {
-                    switch change {
-                    case let .put(forward): group.insert(forward)
-                    case let .remove(id): group.delete(id)
-                    }
-                }
-                store.portForwardGroup = group
-            }
-            if !done.knownHosts.isEmpty {
-                var put: [KnownHostEntry] = []
-                var removed: [UUID] = []
-                for change in done.knownHosts {
-                    switch change {
-                    case let .put(entry): put.append(entry)
-                    case let .remove(id): removed.append(id)
-                    }
-                }
-                KnownHosts.shared.applySynced(put: put, remove: removed)
-            }
-            for change in done.preferences {
-                // A preference reset elsewhere keeps its value here: a
-                // device with no value has nothing better to offer.
-                guard case let .put(item) = change,
-                      let preference = preferences.first(where: { $0.key == item.key })
-                else { continue }
-                preference.write(item.value)
-            }
-            if !done.preferences.isEmpty { preferenceValues = readPreferences() }
-            // Another device's activity is added, not recorded: it is not
-            // sent on as this device's own.
-            for entry in done.activity { AgentServer.shared.log.merge(entry) }
-            state = done.state
-            if let upload = done.upload {
-                do {
-                    try transport.write(upload)
-                } catch {
-                    status = .failed(error.localizedDescription)
-                    return
+    private func applyDone(_ done: SyncOutcome.Done) {
+        key = done.key
+        if !done.machines.isEmpty {
+            var group = store.machineGroup
+            for change in done.machines {
+                switch change {
+                case let .put(machine): group.insert(machine)
+                case let .remove(id): group.delete(id)
                 }
             }
-            status = .synced(Date())
+            store.machineGroup = group
         }
+        if !done.identities.isEmpty {
+            var group = store.identityGroup
+            for change in done.identities {
+                switch change {
+                case let .put(identity): group.insert(identity)
+                case let .remove(id): group.delete(id)
+                }
+            }
+            store.identityGroup = group
+        }
+        if !done.snippets.isEmpty {
+            var group = store.snippetGroup
+            for change in done.snippets {
+                switch change {
+                case let .put(snippet): group.insert(snippet)
+                case let .remove(id): group.delete(id)
+                }
+            }
+            store.snippetGroup = group
+        }
+        if !done.portForwards.isEmpty {
+            var group = store.portForwardGroup
+            for change in done.portForwards {
+                switch change {
+                case let .put(forward): group.insert(forward)
+                case let .remove(id): group.delete(id)
+                }
+            }
+            store.portForwardGroup = group
+        }
+        if !done.knownHosts.isEmpty {
+            var put: [KnownHostEntry] = []
+            var removed: [UUID] = []
+            for change in done.knownHosts {
+                switch change {
+                case let .put(entry): put.append(entry)
+                case let .remove(id): removed.append(id)
+                }
+            }
+            KnownHosts.shared.applySynced(put: put, remove: removed)
+        }
+        for change in done.preferences {
+            // A preference reset elsewhere keeps its value here: a
+            // device with no value has nothing better to offer.
+            guard case let .put(item) = change,
+                  let preference = preferences.first(where: { $0.key == item.key })
+            else { continue }
+            preference.write(item.value)
+        }
+        if !done.preferences.isEmpty { preferenceValues = readPreferences() }
+        // Another device's activity is added, not recorded: it is not
+        // sent on as this device's own.
+        for entry in done.activity { AgentServer.shared.log.merge(entry) }
+        state = done.state
+        status = .synced(Date())
     }
 }

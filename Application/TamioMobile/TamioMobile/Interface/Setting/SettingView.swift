@@ -149,11 +149,11 @@ struct SettingView: View {
                         .padding(16)
                     }
                     .appleGroupedBackground()
-                    .navigationTitle("iCloud Sync")
+                    .navigationTitle("Cloud Sync")
                     .navigationBarTitleDisplayMode(.inline)
                 } label: {
                     HStack(spacing: 12) {
-                        settingLabel("iCloud Sync", icon: "icloud.fill", tint: .blue)
+                        settingLabel("Cloud Sync", icon: "icloud.fill", tint: .blue)
                         Spacer()
                         Text(syncStatusLabel)
                             .font(.subheadline)

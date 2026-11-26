@@ -35,7 +35,7 @@ struct SettingsView: View {
                 ConfigHostSettingsSection(id: "general.files", keywords: "files sftp hidden dot files show") {
                     FilesSettings()
                 },
-                ConfigHostSettingsSection(id: "general.sync", keywords: "icloud sync cloud encrypted passphrase servers identities credentials devices backup export import transfer") {
+                ConfigHostSettingsSection(id: "general.sync", keywords: "icloud sync cloud cloudflare r2 s3 encrypted passphrase servers identities credentials devices backup export import transfer") {
                     VStack(spacing: RX.Space.s4) {
                         CloudSyncSettings()
                         MacBackupTransferSettings()

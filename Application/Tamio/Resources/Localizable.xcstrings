@@ -101,9 +101,7 @@
         }
       }
     },
-    "·" : {
-
-    },
+    "·" : {},
     "· %@" : {
       "localizations" : {
         "en" : {
@@ -120,9 +118,7 @@
         }
       }
     },
-    "· Context trimmed" : {
-
-    },
+    "· Context trimmed" : {},
     "“%@” already exists in %@." : {
       "localizations" : {
         "en" : {
@@ -139,15 +135,9 @@
         }
       }
     },
-    "(Interrupted)" : {
-
-    },
-    "(No response)" : {
-
-    },
-    "(Stopped)" : {
-
-    },
+    "(Interrupted)" : {},
+    "(No response)" : {},
+    "(Stopped)" : {},
     "[*] Connection Closed" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -266,9 +256,7 @@
         }
       }
     },
-    "@mizorewww · @missuo · @Lakr233 · @sarkrui · @SukkaW · @thedavidweng · @delete-cloud · @FahimFBA · @NyaMisty · @FaiChou" : {
-
-    },
+    "@mizorewww · @missuo · @Lakr233 · @sarkrui · @SukkaW · @thedavidweng · @delete-cloud · @FahimFBA · @NyaMisty · @FaiChou" : {},
     "/ %lld running" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -456,9 +444,7 @@
         }
       }
     },
-    "%@ Copy" : {
-
-    },
+    "%@ Copy" : {},
     "%@ could not be downloaded." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -888,9 +874,7 @@
         }
       }
     },
-    "%lld containers" : {
-
-    },
+    "%lld containers" : {},
     "%lld cores" : {
       "localizations" : {
         "en" : {
@@ -956,9 +940,7 @@
         }
       }
     },
-    "%lld ms" : {
-
-    },
+    "%lld ms" : {},
     "%lld of %lld finished" : {
       "localizations" : {
         "en" : {
@@ -985,12 +967,8 @@
         }
       }
     },
-    "%lld offline" : {
-
-    },
-    "%lld samples" : {
-
-    },
+    "%lld offline" : {},
+    "%lld samples" : {},
     "%lld saved" : {
       "localizations" : {
         "en" : {
@@ -1023,9 +1001,7 @@
         }
       }
     },
-    "%lld Selected" : {
-
-    },
+    "%lld Selected" : {},
     "%lld servers" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -1043,9 +1019,7 @@
         }
       }
     },
-    "%lld servers in scope" : {
-
-    },
+    "%lld servers in scope" : {},
     "%lld servers use it and will try automatic identities instead." : {
       "localizations" : {
         "en" : {
@@ -1079,9 +1053,7 @@
         }
       }
     },
-    "%llds" : {
-
-    },
+    "%llds" : {},
     "••••••" : {
       "localizations" : {
         "en" : {
@@ -1171,9 +1143,7 @@
     "~/.ssh/config" : {
       "shouldTranslate" : false
     },
-    "000000" : {
-
-    },
+    "000000" : {},
     "1" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -1262,9 +1232,7 @@
     "1Password" : {
       "shouldTranslate" : false
     },
-    "6-Digit Pairing Code" : {
-
-    },
+    "6-Digit Pairing Code" : {},
     "22" : {
       "localizations" : {
         "en" : {
@@ -1281,12 +1249,8 @@
         }
       }
     },
-    "32K" : {
-
-    },
-    "64K" : {
-
-    },
+    "32K" : {},
+    "64K" : {},
     "127.0.0.1" : {
       "localizations" : {
         "en" : {
@@ -1303,15 +1267,9 @@
         }
       }
     },
-    "128K" : {
-
-    },
-    "200K" : {
-
-    },
-    "999+" : {
-
-    },
+    "128K" : {},
+    "200K" : {},
+    "999+" : {},
     "5432" : {
       "localizations" : {
         "en" : {
@@ -1560,9 +1518,7 @@
         }
       }
     },
-    "About Tamio" : {
-
-    },
+    "About Tamio" : {},
     "accessibility.collapse" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -2120,15 +2076,9 @@
         }
       }
     },
-    "Add as SSH Server" : {
-
-    },
-    "Add credentials to see live metrics" : {
-
-    },
-    "Add Identity" : {
-
-    },
+    "Add as SSH Server" : {},
+    "Add credentials to see live metrics" : {},
+    "Add Identity" : {},
     "Add Key" : {
       "localizations" : {
         "en" : {
@@ -2145,9 +2095,7 @@
         }
       }
     },
-    "Add Port Forward" : {
-
-    },
+    "Add Port Forward" : {},
     "Add port forward through %@" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -2165,15 +2113,9 @@
         }
       }
     },
-    "Add Provider" : {
-
-    },
-    "Add Remote Provider" : {
-
-    },
-    "Add Server" : {
-
-    },
+    "Add Provider" : {},
+    "Add Remote Provider" : {},
+    "Add Server" : {},
     "Add server %@" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -2191,9 +2133,7 @@
         }
       }
     },
-    "Add Snippet" : {
-
-    },
+    "Add Snippet" : {},
     "Add SSH key %@" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -2227,12 +2167,8 @@
         }
       }
     },
-    "Add your first SSH server to monitor live metrics, browse SFTP files, and open Ghostty terminals." : {
-
-    },
-    "Adding server…" : {
-
-    },
+    "Add your first SSH server to monitor live metrics, browse SFTP files, and open Ghostty terminals." : {},
+    "Adding server…" : {},
     "Address" : {
       "localizations" : {
         "en" : {
@@ -2249,9 +2185,7 @@
         }
       }
     },
-    "Address (IP or hostname)" : {
-
-    },
+    "Address (IP or hostname)" : {},
     "Addresses hidden" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -2352,9 +2286,7 @@
         }
       }
     },
-    "Agent History" : {
-
-    },
+    "Agent History" : {},
     "Agents (Claude Code, Codex, any MCP client) can list your servers and their live status, and, when you approve, run commands and manage servers, keys, snippets and port forwards. They never get passwords or private keys." : {
       "localizations" : {
         "en" : {
@@ -2403,18 +2335,10 @@
         }
       }
     },
-    "AI API Keys" : {
-
-    },
-    "AI Providers" : {
-
-    },
-    "AI providers & API keys" : {
-
-    },
-    "AI request failed (HTTP %lld)." : {
-
-    },
+    "AI API Keys" : {},
+    "AI Providers" : {},
+    "AI providers & API keys" : {},
+    "AI request failed (HTTP %lld)." : {},
     "All" : {
       "localizations" : {
         "en" : {
@@ -2431,9 +2355,7 @@
         }
       }
     },
-    "All Categories" : {
-
-    },
+    "All Categories" : {},
     "All done" : {
       "localizations" : {
         "en" : {
@@ -2483,9 +2405,7 @@
         }
       }
     },
-    "All Servers (%lld)" : {
-
-    },
+    "All Servers (%lld)" : {},
     "Allow" : {
       "localizations" : {
         "en" : {
@@ -2502,9 +2422,7 @@
         }
       }
     },
-    "Allow 1 Hour" : {
-
-    },
+    "Allow 1 Hour" : {},
     "Allow for 1 Hour" : {
       "localizations" : {
         "en" : {
@@ -2636,9 +2554,7 @@
         }
       }
     },
-    "Anthropic Compatible" : {
-
-    },
+    "Anthropic Compatible" : {},
     "Any key the agent holds" : {
       "localizations" : {
         "en" : {
@@ -2655,12 +2571,8 @@
         }
       }
     },
-    "API Key" : {
-
-    },
-    "API Key (Optional)" : {
-
-    },
+    "API Key" : {},
+    "API Key (Optional)" : {},
     "Appearance, the terminal's configuration, sessions, hidden files, the connection timeout and live status." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -2678,33 +2590,15 @@
         }
       }
     },
-    "Apple Intelligence" : {
-
-    },
-    "Apple Intelligence (On-Device)" : {
-
-    },
-    "Apple Intelligence (PCC)" : {
-
-    },
-    "Apple Intelligence is currently unavailable. Configure a remote AI provider instead." : {
-
-    },
-    "Apple Intelligence model is downloading. You can also configure a remote AI provider." : {
-
-    },
-    "Apple Intelligence Private Cloud Compute is currently unavailable." : {
-
-    },
-    "Apple Private Cloud Compute is temporarily unavailable. Try again in a moment." : {
-
-    },
-    "Apple Private Cloud Compute usage limit reached. Try again later or switch to On-Device / another provider." : {
-
-    },
-    "Approval Required" : {
-
-    },
+    "Apple Intelligence" : {},
+    "Apple Intelligence (On-Device)" : {},
+    "Apple Intelligence (PCC)" : {},
+    "Apple Intelligence is currently unavailable. Configure a remote AI provider instead." : {},
+    "Apple Intelligence model is downloading. You can also configure a remote AI provider." : {},
+    "Apple Intelligence Private Cloud Compute is currently unavailable." : {},
+    "Apple Private Cloud Compute is temporarily unavailable. Try again in a moment." : {},
+    "Apple Private Cloud Compute usage limit reached. Try again later or switch to On-Device / another provider." : {},
+    "Approval Required" : {},
     "Approvals" : {
       "localizations" : {
         "en" : {
@@ -2721,9 +2615,7 @@
         }
       }
     },
-    "Approve" : {
-
-    },
+    "Approve" : {},
     "Ask before closing a session" : {
       "localizations" : {
         "en" : {
@@ -2740,15 +2632,9 @@
         }
       }
     },
-    "Ask to check metrics, run batch commands, or manage servers…" : {
-
-    },
-    "Assistant" : {
-
-    },
-    "Assistant Preferences" : {
-
-    },
+    "Ask to check metrics, run batch commands, or manage servers…" : {},
+    "Assistant" : {},
+    "Assistant Preferences" : {},
     "At least %lld characters." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -2766,18 +2652,10 @@
         }
       }
     },
-    "Audit crontabs and systemd timers across my servers and highlight any broken or suspicious scheduled jobs." : {
-
-    },
-    "Audit listening ports, SSH authentication policy, root login, sudoers, and recent failed SSH logins." : {
-
-    },
-    "Audit open listening ports, SSH authentication policy, and recent failed login attempts across my servers." : {
-
-    },
-    "Audit root/system crontabs and systemd timers to spot broken scheduled jobs or suspicious entries." : {
-
-    },
+    "Audit crontabs and systemd timers across my servers and highlight any broken or suspicious scheduled jobs." : {},
+    "Audit listening ports, SSH authentication policy, root login, sudoers, and recent failed SSH logins." : {},
+    "Audit open listening ports, SSH authentication policy, and recent failed login attempts across my servers." : {},
+    "Audit root/system crontabs and systemd timers to spot broken scheduled jobs or suspicious entries." : {},
     "Authentication" : {
       "localizations" : {
         "en" : {
@@ -2811,9 +2689,7 @@
         }
       }
     },
-    "Automatically append /v1 suffix" : {
-
-    },
+    "Automatically append /v1 suffix" : {},
     "Back" : {
       "localizations" : {
         "en" : {
@@ -2830,12 +2706,8 @@
         }
       }
     },
-    "Backup exported %@" : {
-
-    },
-    "Backup exported to %@." : {
-
-    },
+    "Backup exported %@" : {},
+    "Backup exported to %@." : {},
     "badge.deprecated" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -2853,9 +2725,7 @@
         }
       }
     },
-    "Base URL" : {
-
-    },
+    "Base URL" : {},
     "Based on" : {
       "localizations" : {
         "en" : {
@@ -2872,21 +2742,11 @@
         }
       }
     },
-    "Baseline" : {
-
-    },
-    "Batch Disk & Log Audit" : {
-
-    },
-    "Batch Ops" : {
-
-    },
-    "Batch-check Let's Encrypt, Nginx, and Caddy TLS certificate expiration dates and auto-renewal timers." : {
-
-    },
-    "Batch-inspect disk usage, large directories, systemd journal size, and Docker reclaimable space." : {
-
-    },
+    "Baseline" : {},
+    "Batch Disk & Log Audit" : {},
+    "Batch Ops" : {},
+    "Batch-check Let's Encrypt, Nginx, and Caddy TLS certificate expiration dates and auto-renewal timers." : {},
+    "Batch-inspect disk usage, large directories, systemd journal size, and Docker reclaimable space." : {},
     "Bind" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -3155,9 +3015,7 @@
         }
       }
     },
-    "Cancel Edit" : {
-
-    },
+    "Cancel Edit" : {},
     "Cancelled" : {
       "localizations" : {
         "en" : {
@@ -3191,12 +3049,8 @@
         }
       }
     },
-    "Captures visible screen text or scrollback transcript from an open Tamio terminal." : {
-
-    },
-    "Category" : {
-
-    },
+    "Captures visible screen text or scrollback transcript from an open Tamio terminal." : {},
+    "Category" : {},
     "category.about.title" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -3452,24 +3306,12 @@
         }
       }
     },
-    "Charts" : {
-
-    },
-    "Check disk usage across my servers and find the largest directories, systemd journal size, and reclaimable Docker space." : {
-
-    },
-    "Check Docker containers across my servers and highlight any exited, restarting, or unhealthy containers." : {
-
-    },
-    "Check failed systemd services, recent unexpected reboots, and kernel OOM kills across my servers." : {
-
-    },
-    "Check failed systemd units, kernel OOM kills, and recent unexpected reboots across server groups." : {
-
-    },
-    "Check firewall status and publicly exposed listening ports across my servers." : {
-
-    },
+    "Charts" : {},
+    "Check disk usage across my servers and find the largest directories, systemd journal size, and reclaimable Docker space." : {},
+    "Check Docker containers across my servers and highlight any exited, restarting, or unhealthy containers." : {},
+    "Check failed systemd services, recent unexpected reboots, and kernel OOM kills across my servers." : {},
+    "Check failed systemd units, kernel OOM kills, and recent unexpected reboots across server groups." : {},
+    "Check firewall status and publicly exposed listening ports across my servers." : {},
     "Check for updates automatically" : {
       "localizations" : {
         "en" : {
@@ -3502,9 +3344,7 @@
         }
       }
     },
-    "Check Nginx and Caddy status, config validity, and recent error logs across my servers." : {
-
-    },
+    "Check Nginx and Caddy status, config validity, and recent error logs across my servers." : {},
     "Check now" : {
       "localizations" : {
         "en" : {
@@ -3521,18 +3361,10 @@
         }
       }
     },
-    "Check pending package and security updates and see which servers require a reboot." : {
-
-    },
-    "Check PostgreSQL, MySQL, and Redis health, active connections, memory usage, and recent backup files across my servers." : {
-
-    },
-    "Check PostgreSQL, MySQL/MariaDB, and Redis service health, active connections, memory, and backup freshness." : {
-
-    },
-    "Check running, exited, and unhealthy Docker containers plus per-container CPU and memory across servers." : {
-
-    },
+    "Check pending package and security updates and see which servers require a reboot." : {},
+    "Check PostgreSQL, MySQL, and Redis health, active connections, memory usage, and recent backup files across my servers." : {},
+    "Check PostgreSQL, MySQL/MariaDB, and Redis service health, active connections, memory, and backup freshness." : {},
+    "Check running, exited, and unhealthy Docker containers plus per-container CPU and memory across servers." : {},
     "Check the connection, save, and open a terminal (↩)" : {
       "localizations" : {
         "en" : {
@@ -3549,9 +3381,7 @@
         }
       }
     },
-    "Check TLS/SSL certificate expiration dates and auto-renewal timers across my servers." : {
-
-    },
+    "Check TLS/SSL certificate expiration dates and auto-renewal timers across my servers." : {},
     "Choose" : {
       "localizations" : {
         "en" : {
@@ -3958,9 +3788,7 @@
         }
       }
     },
-    "Close Find (Esc)" : {
-
-    },
+    "Close Find (Esc)" : {},
     "Close Inspector" : {
       "localizations" : {
         "en" : {
@@ -4444,9 +4272,7 @@
         }
       }
     },
-    "Command snippets and saved SSH port forwarding rules." : {
-
-    },
+    "Command snippets and saved SSH port forwarding rules." : {},
     "Comment" : {
       "localizations" : {
         "en" : {
@@ -4463,21 +4289,11 @@
         }
       }
     },
-    "Completed multiple tool rounds. Send a follow-up to continue." : {
-
-    },
-    "Compress into New Chat" : {
-
-    },
-    "Compressed from \"%@\"" : {
-
-    },
-    "Configuration imported." : {
-
-    },
-    "Configure an AI Provider" : {
-
-    },
+    "Completed multiple tool rounds. Send a follow-up to continue." : {},
+    "Compress into New Chat" : {},
+    "Compressed from \"%@\"" : {},
+    "Configuration imported." : {},
+    "Configure an AI Provider" : {},
     "Configure credentials later" : {
       "localizations" : {
         "en" : {
@@ -4494,12 +4310,8 @@
         }
       }
     },
-    "Configured Providers" : {
-
-    },
-    "Configured remote AI endpoints, models, and Keychain API keys." : {
-
-    },
+    "Configured Providers" : {},
+    "Configured remote AI endpoints, models, and Keychain API keys." : {},
     "Confirm before closing a connected terminal or quitting." : {
       "localizations" : {
         "en" : {
@@ -4516,9 +4328,7 @@
         }
       }
     },
-    "Confirm Import" : {
-
-    },
+    "Confirm Import" : {},
     "Connect" : {
       "localizations" : {
         "en" : {
@@ -4535,12 +4345,8 @@
         }
       }
     },
-    "Connect OpenAI, Anthropic Claude, Gemini, DeepSeek, Ollama, or enable Apple Intelligence to manage your SSH servers with live metrics and approval-gated MCP tools." : {
-
-    },
-    "Connect through Relay" : {
-
-    },
+    "Connect OpenAI, Anthropic Claude, Gemini, DeepSeek, Ollama, or enable Apple Intelligence to manage your SSH servers with live metrics and approval-gated MCP tools." : {},
+    "Connect through Relay" : {},
     "Connect to host" : {
       "localizations" : {
         "en" : {
@@ -4557,12 +4363,8 @@
         }
       }
     },
-    "Connected" : {
-
-    },
-    "Connected · %lld models available" : {
-
-    },
+    "Connected" : {},
+    "Connected · %lld models available" : {},
     "Connecting" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -4688,9 +4490,7 @@
         }
       }
     },
-    "Context Token Budget" : {
-
-    },
+    "Context Token Budget" : {},
     "Continue" : {
       "localizations" : {
         "en" : {
@@ -4723,15 +4523,9 @@
         }
       }
     },
-    "Conversation Actions" : {
-
-    },
-    "Conversation Title" : {
-
-    },
-    "Conversations" : {
-
-    },
+    "Conversation Actions" : {},
+    "Conversation Title" : {},
+    "Conversations" : {},
     "Copy" : {
       "localizations" : {
         "en" : {
@@ -5010,9 +4804,7 @@
         }
       }
     },
-    "Could not connect to the server: %@" : {
-
-    },
+    "Could not connect to the server: %@" : {},
     "Could not create the private SSH configuration snapshot." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -5231,9 +5023,7 @@
         }
       }
     },
-    "Count" : {
-
-    },
+    "Count" : {},
     "CPU" : {
       "localizations" : {
         "en" : {
@@ -5250,9 +5040,7 @@
         }
       }
     },
-    "CPU & Memory Bottleneck" : {
-
-    },
+    "CPU & Memory Bottleneck" : {},
     "CPU %@%%" : {
       "localizations" : {
         "en" : {
@@ -5269,9 +5057,7 @@
         }
       }
     },
-    "CPU, memory, disk & load across servers" : {
-
-    },
+    "CPU, memory, disk & load across servers" : {},
     "CPU%" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -5338,9 +5124,7 @@
         }
       }
     },
-    "Creating SSH identity…" : {
-
-    },
+    "Creating SSH identity…" : {},
     "Credentials" : {
       "localizations" : {
         "en" : {
@@ -5357,12 +5141,8 @@
         }
       }
     },
-    "Cron & Systemd Timers" : {
-
-    },
-    "Cross-Session Memory (inject recent chat summaries)" : {
-
-    },
+    "Cron & Systemd Timers" : {},
+    "Cross-Session Memory (inject recent chat summaries)" : {},
     "Custom" : {
       "localizations" : {
         "en" : {
@@ -5379,24 +5159,12 @@
         }
       }
     },
-    "Custom /v1 endpoint" : {
-
-    },
-    "Custom AI" : {
-
-    },
-    "Custom Messages API" : {
-
-    },
-    "Custom Ops Skills" : {
-
-    },
-    "Custom server operations skill" : {
-
-    },
-    "Custom SKILL.md runbooks, enabled states, memory, and context budget." : {
-
-    },
+    "Custom /v1 endpoint" : {},
+    "Custom AI" : {},
+    "Custom Messages API" : {},
+    "Custom Ops Skills" : {},
+    "Custom server operations skill" : {},
+    "Custom SKILL.md runbooks, enabled states, memory, and context budget." : {},
     "Dark" : {
       "localizations" : {
         "en" : {
@@ -5430,12 +5198,8 @@
         }
       }
     },
-    "Database" : {
-
-    },
-    "Database & Redis Health" : {
-
-    },
+    "Database" : {},
+    "Database & Redis Health" : {},
     "Date Modified" : {
       "localizations" : {
         "en" : {
@@ -5727,9 +5491,7 @@
         }
       }
     },
-    "Device name" : {
-
-    },
+    "Device name" : {},
     "dialog.reset_terminal.message" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -5911,12 +5673,8 @@
         }
       }
     },
-    "Disk & Log Cleanup" : {
-
-    },
-    "Disk & Logs" : {
-
-    },
+    "Disk & Log Cleanup" : {},
+    "Disk & Logs" : {},
     "Disks" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -5934,18 +5692,10 @@
         }
       }
     },
-    "Docker" : {
-
-    },
-    "Docker Compose & Image Prune" : {
-
-    },
-    "Docker Fleet Audit" : {
-
-    },
-    "Docker is not available on this server" : {
-
-    },
+    "Docker" : {},
+    "Docker Compose & Image Prune" : {},
+    "Docker Fleet Audit" : {},
+    "Docker is not available on this server" : {},
     "Docker isn't installed on this server." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -5995,9 +5745,7 @@
         }
       }
     },
-    "Download" : {
-
-    },
+    "Download" : {},
     "Download Completed" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -6637,15 +6385,9 @@
         }
       }
     },
-    "Edit" : {
-
-    },
-    "Edit & Resend" : {
-
-    },
-    "Edit & Resend…" : {
-
-    },
+    "Edit" : {},
+    "Edit & Resend" : {},
+    "Edit & Resend…" : {},
     "Edit Port Forward" : {
       "localizations" : {
         "en" : {
@@ -6662,9 +6404,7 @@
         }
       }
     },
-    "Edit Remote Provider" : {
-
-    },
+    "Edit Remote Provider" : {},
     "Edit Server" : {
       "localizations" : {
         "en" : {
@@ -6713,9 +6453,7 @@
         }
       }
     },
-    "Editing this message will replace all subsequent replies in this conversation." : {
-
-    },
+    "Editing this message will replace all subsequent replies in this conversation." : {},
     "Effective OpenSSH settings" : {
       "localizations" : {
         "en" : {
@@ -6732,15 +6470,9 @@
         }
       }
     },
-    "Emoji" : {
-
-    },
-    "Enable Apple Intelligence in Settings, or configure a remote AI provider." : {
-
-    },
-    "Encrypt backup with passphrase" : {
-
-    },
+    "Emoji" : {},
+    "Enable Apple Intelligence in Settings, or configure a remote AI provider." : {},
+    "Encrypt backup with passphrase" : {},
     "End user license agreement" : {
       "localizations" : {
         "en" : {
@@ -6790,12 +6522,8 @@
         }
       }
     },
-    "Enter the 6-digit code shown under Remote Access on the other device." : {
-
-    },
-    "Enter the passphrase used when exporting this backup." : {
-
-    },
+    "Enter the 6-digit code shown under Remote Access on the other device." : {},
+    "Enter the passphrase used when exporting this backup." : {},
     "Enter Your Passphrase" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -6975,27 +6703,13 @@
         }
       }
     },
-    "Exited, restarting & unhealthy containers" : {
-
-    },
-    "Export Backup…" : {
-
-    },
-    "Export Markdown…" : {
-
-    },
-    "Export or import selected categories as a .tamiobackup.json file." : {
-
-    },
-    "Export SSH Config" : {
-
-    },
-    "Exporting SSH config…" : {
-
-    },
-    "Exports an AES-256-GCM .tamiobackup.json compatible with Tamio on iPhone, iPad, and Mac." : {
-
-    },
+    "Exited, restarting & unhealthy containers" : {},
+    "Export Backup…" : {},
+    "Export Markdown…" : {},
+    "Export or import selected categories as a .tamiobackup.json file." : {},
+    "Export SSH Config" : {},
+    "Exporting SSH config…" : {},
+    "Exports an AES-256-GCM .tamiobackup.json compatible with Tamio on iPhone, iPad, and Mac." : {},
     "F8FF" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -7080,12 +6794,8 @@
         }
       }
     },
-    "Failed to decode AI response: %@" : {
-
-    },
-    "Failed to encrypt backup data." : {
-
-    },
+    "Failed to decode AI response: %@" : {},
+    "Failed to encrypt backup data." : {},
     "Failed to Rename" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -7154,9 +6864,7 @@
         }
       }
     },
-    "Fetch Models" : {
-
-    },
+    "Fetch Models" : {},
     "Files" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -7238,33 +6946,15 @@
         }
       }
     },
-    "Filter processes…" : {
-
-    },
-    "Filter servers" : {
-
-    },
-    "Find" : {
-
-    },
-    "Find in terminal" : {
-
-    },
-    "Find in terminal (⌘F)" : {
-
-    },
-    "Find top CPU and memory consuming processes, swap usage, and zombie processes across my servers." : {
-
-    },
-    "Firewall & Port Exposure" : {
-
-    },
-    "Fleet Health" : {
-
-    },
-    "Fleet Health Check" : {
-
-    },
+    "Filter processes…" : {},
+    "Filter servers" : {},
+    "Find" : {},
+    "Find in terminal" : {},
+    "Find in terminal (⌘F)" : {},
+    "Find top CPU and memory consuming processes, swap usage, and zombie processes across my servers." : {},
+    "Firewall & Port Exposure" : {},
+    "Fleet Health" : {},
+    "Fleet Health Check" : {},
     "Folder Created" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -7620,9 +7310,7 @@
         }
       }
     },
-    "Force Kill (kill -9)" : {
-
-    },
+    "Force Kill (kill -9)" : {},
     "Forget" : {
       "localizations" : {
         "en" : {
@@ -7719,9 +7407,7 @@
         }
       }
     },
-    "Fork Conversation Here" : {
-
-    },
+    "Fork Conversation Here" : {},
     "Forward" : {
       "localizations" : {
         "en" : {
@@ -7836,9 +7522,7 @@
         }
       }
     },
-    "Ghost Remote" : {
-
-    },
+    "Ghost Remote" : {},
     "Ghostty setting: %@" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -9028,24 +8712,12 @@
         }
       }
     },
-    "Import" : {
-
-    },
-    "Import .vtrpsc Relay File…" : {
-
-    },
-    "Import .vtrpsc…" : {
-
-    },
-    "Import a .vtrpsc file from your self-hosted iGhostVT Relay server to reach paired devices outside your local network." : {
-
-    },
-    "Import Backup…" : {
-
-    },
-    "Import File…" : {
-
-    },
+    "Import" : {},
+    "Import .vtrpsc Relay File…" : {},
+    "Import .vtrpsc…" : {},
+    "Import a .vtrpsc file from your self-hosted iGhostVT Relay server to reach paired devices outside your local network." : {},
+    "Import Backup…" : {},
+    "Import File…" : {},
     "Import from SSH Config" : {
       "localizations" : {
         "en" : {
@@ -9094,9 +8766,7 @@
         }
       }
     },
-    "Import Mode" : {
-
-    },
+    "Import Mode" : {},
     "Import Selected" : {
       "localizations" : {
         "en" : {
@@ -9113,9 +8783,7 @@
         }
       }
     },
-    "Import SKILL.md from GitHub or raw URL…" : {
-
-    },
+    "Import SKILL.md from GitHub or raw URL…" : {},
     "Import this private key into Tamio" : {
       "localizations" : {
         "en" : {
@@ -9132,9 +8800,7 @@
         }
       }
     },
-    "Import URL" : {
-
-    },
+    "Import URL" : {},
     "Import…" : {
       "localizations" : {
         "en" : {
@@ -9167,9 +8833,7 @@
         }
       }
     },
-    "Imported skill \"%@\"." : {
-
-    },
+    "Imported skill \"%@\"." : {},
     "Importing OpenSSH private keys is available on macOS." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -9187,9 +8851,7 @@
         }
       }
     },
-    "Include Full Scrollback" : {
-
-    },
+    "Include Full Scrollback" : {},
     "Incomplete" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -9207,9 +8869,7 @@
         }
       }
     },
-    "Incorrect passphrase. Unable to decrypt this backup." : {
-
-    },
+    "Incorrect passphrase. Unable to decrypt this backup." : {},
     "Insert Without Running" : {
       "localizations" : {
         "en" : {
@@ -9226,24 +8886,12 @@
         }
       }
     },
-    "Inspect CPU, memory, root disk, load average, and uptime across all servers and rank risks." : {
-
-    },
-    "Inspect live metrics, diagnose services, and run approval-gated commands across your servers." : {
-
-    },
-    "Inspect Server" : {
-
-    },
-    "Inspect TCP socket states (TIME_WAIT/CLOSE_WAIT), NIC packet drops, DNS resolution, and outbound latency." : {
-
-    },
-    "Inspect ufw, firewalld, nftables, or iptables rules and cross-check against public listening sockets." : {
-
-    },
-    "Inspecting server details…" : {
-
-    },
+    "Inspect CPU, memory, root disk, load average, and uptime across all servers and rank risks." : {},
+    "Inspect live metrics, diagnose services, and run approval-gated commands across your servers." : {},
+    "Inspect Server" : {},
+    "Inspect TCP socket states (TIME_WAIT/CLOSE_WAIT), NIC packet drops, DNS resolution, and outbound latency." : {},
+    "Inspect ufw, firewalld, nftables, or iptables rules and cross-check against public listening sockets." : {},
+    "Inspecting server details…" : {},
     "Install Skill" : {
       "localizations" : {
         "en" : {
@@ -9310,12 +8958,8 @@
         }
       }
     },
-    "Invalid provider URL: %@" : {
-
-    },
-    "Inventory pending apt/dnf/yum/apk security updates and check whether any server requires a reboot." : {
-
-    },
+    "Invalid provider URL: %@" : {},
+    "Inventory pending apt/dnf/yum/apk security updates and check whether any server requires a reboot." : {},
     "IO wait" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -11481,12 +11125,8 @@
         }
       }
     },
-    "LAN / self-hosted" : {
-
-    },
-    "Large dirs, journalctl & Docker space" : {
-
-    },
+    "LAN / self-hosted" : {},
+    "Large dirs, journalctl & Docker space" : {},
     "Larger Text" : {
       "localizations" : {
         "en" : {
@@ -11685,24 +11325,12 @@
         }
       }
     },
-    "List active Compose stacks, dangling images, unused volumes, and prepare safe image updates or cleanup." : {
-
-    },
-    "List Docker Compose stacks and reclaimable image/cache space across my servers." : {
-
-    },
-    "List Identities" : {
-
-    },
-    "List Port Forwards" : {
-
-    },
-    "List Servers" : {
-
-    },
-    "List Snippets" : {
-
-    },
+    "List active Compose stacks, dangling images, unused volumes, and prepare safe image updates or cleanup." : {},
+    "List Docker Compose stacks and reclaimable image/cache space across my servers." : {},
+    "List Identities" : {},
+    "List Port Forwards" : {},
+    "List Servers" : {},
+    "List Snippets" : {},
     "Listen local" : {
       "localizations" : {
         "en" : {
@@ -11735,18 +11363,10 @@
         }
       }
     },
-    "Listing port forwards…" : {
-
-    },
-    "Listing saved servers…" : {
-
-    },
-    "Listing saved snippets…" : {
-
-    },
-    "Listing SSH identities…" : {
-
-    },
+    "Listing port forwards…" : {},
+    "Listing saved servers…" : {},
+    "Listing saved snippets…" : {},
+    "Listing SSH identities…" : {},
     "Live" : {
       "localizations" : {
         "en" : {
@@ -11763,9 +11383,7 @@
         }
       }
     },
-    "Live Metrics" : {
-
-    },
+    "Live Metrics" : {},
     "Live server status" : {
       "localizations" : {
         "en" : {
@@ -11799,9 +11417,7 @@
         }
       }
     },
-    "Live status is paused in Settings" : {
-
-    },
+    "Live status is paused in Settings" : {},
     "Load" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -11869,18 +11485,10 @@
         }
       }
     },
-    "Load Ops Skill" : {
-
-    },
-    "Loading containers…" : {
-
-    },
-    "Loading operations skill…" : {
-
-    },
-    "Loading processes…" : {
-
-    },
+    "Load Ops Skill" : {},
+    "Loading containers…" : {},
+    "Loading operations skill…" : {},
+    "Loading processes…" : {},
     "Loading... %@" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -11914,9 +11522,7 @@
         }
       }
     },
-    "Local AI gateway" : {
-
-    },
+    "Local AI gateway" : {},
     "Local and remote forwards, and the server each uses." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -11934,9 +11540,7 @@
         }
       }
     },
-    "Local Network" : {
-
-    },
+    "Local Network" : {},
     "localhost:%lld → %@:%lld (from the server)" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -11954,9 +11558,7 @@
         }
       }
     },
-    "Log Activity" : {
-
-    },
+    "Log Activity" : {},
     "Logs" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -12072,9 +11674,7 @@
         }
       }
     },
-    "Manage AI Providers…" : {
-
-    },
+    "Manage AI Providers…" : {},
     "Match conditions can depend on this Mac, its network, and the time of import. Review the resolved settings." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -12224,9 +11824,7 @@
         }
       }
     },
-    "Memory / Swap" : {
-
-    },
+    "Memory / Swap" : {},
     "menu.presets" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -12244,12 +11842,8 @@
         }
       }
     },
-    "Merge (Keep Existing)" : {
-
-    },
-    "Minimum 4 characters." : {
-
-    },
+    "Merge (Keep Existing)" : {},
+    "Minimum 4 characters." : {},
     "Missing" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -12267,12 +11861,8 @@
         }
       }
     },
-    "Missing API key for %@. Configure it in AI Providers." : {
-
-    },
-    "Missing pairing key for %@. Pair again to reconnect." : {
-
-    },
+    "Missing API key for %@. Configure it in AI Providers." : {},
+    "Missing pairing key for %@. Pair again to reconnect." : {},
     "missuo/tamio on GitHub" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -12293,9 +11883,7 @@
     "mizorewww/catussh · Lakr233/Rayon" : {
       "shouldTranslate" : false
     },
-    "Model" : {
-
-    },
+    "Model" : {},
     "Monitor" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -12379,9 +11967,7 @@
         }
       }
     },
-    "Multi-model router" : {
-
-    },
+    "Multi-model router" : {},
     "Name" : {
       "localizations" : {
         "en" : {
@@ -12432,9 +12018,7 @@
         }
       }
     },
-    "Nearby on Local Network" : {
-
-    },
+    "Nearby on Local Network" : {},
     "Needs credentials" : {
       "localizations" : {
         "en" : {
@@ -12518,12 +12102,8 @@
         }
       }
     },
-    "Network & TCP Diagnostics" : {
-
-    },
-    "Network & Web" : {
-
-    },
+    "Network & TCP Diagnostics" : {},
+    "Network & Web" : {},
     "Never" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -12557,9 +12137,7 @@
         }
       }
     },
-    "New Conversation" : {
-
-    },
+    "New Conversation" : {},
     "New folder" : {
       "localizations" : {
         "en" : {
@@ -12800,12 +12378,8 @@
         }
       }
     },
-    "Next Match (⌘G)" : {
-
-    },
-    "Nginx & Caddy Proxy Audit" : {
-
-    },
+    "Next Match (⌘G)" : {},
+    "Nginx & Caddy Proxy Audit" : {},
     "Nice" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -12938,9 +12512,7 @@
         }
       }
     },
-    "No containers found" : {
-
-    },
+    "No containers found" : {},
     "No containers on this server." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -13108,15 +12680,9 @@
         }
       }
     },
-    "No matching servers" : {
-
-    },
-    "No model selected. Choose or enter a model in AI Providers." : {
-
-    },
-    "No paired devices yet. Enable Remote Access on your Mac or iGhostVT device and pair with its 6-digit code." : {
-
-    },
+    "No matching servers" : {},
+    "No model selected. Choose or enter a model in AI Providers." : {},
+    "No paired devices yet. Enable Remote Access on your Mac or iGhostVT device and pair with its 6-digit code." : {},
     "No password or key" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -13150,9 +12716,7 @@
         }
       }
     },
-    "No processes" : {
-
-    },
+    "No processes" : {},
     "No server" : {
       "localizations" : {
         "en" : {
@@ -13270,9 +12834,7 @@
         }
       }
     },
-    "No Servers Yet" : {
-
-    },
+    "No Servers Yet" : {},
     "No snippets yet" : {
       "localizations" : {
         "en" : {
@@ -13619,9 +13181,7 @@
         }
       }
     },
-    "Ollama (Local)" : {
-
-    },
+    "Ollama (Local)" : {},
     "On unless you turn it off, so your servers and what agents did on them are never lost with a Mac. Everything is encrypted on this device before it goes to iCloud, under a passphrase kept in your iCloud Keychain, so your other Macs sync by themselves. Apple cannot read it." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -13639,12 +13199,8 @@
         }
       }
     },
-    "On-Device" : {
-
-    },
-    "On-device context refreshed with recent summary." : {
-
-    },
+    "On-Device" : {},
+    "On-device context refreshed with recent summary." : {},
     "Once a day. A new version shows at the bottom of the sidebar." : {
       "localizations" : {
         "en" : {
@@ -13758,12 +13314,8 @@
         }
       }
     },
-    "Open ports, SSH policy & failed logins" : {
-
-    },
-    "Open Server Terminal" : {
-
-    },
+    "Open ports, SSH policy & failed logins" : {},
+    "Open Server Terminal" : {},
     "Open Tamio" : {
       "localizations" : {
         "en" : {
@@ -13860,12 +13412,8 @@
         }
       }
     },
-    "OpenAI Compatible" : {
-
-    },
-    "Opens a Ghostty SSH terminal for the chosen server in Tamio." : {
-
-    },
+    "OpenAI Compatible" : {},
+    "Opens a Ghostty SSH terminal for the chosen server in Tamio." : {},
     "OpenSSH could not resolve this host. Check the configuration for invalid or unsupported settings." : {
       "localizations" : {
         "en" : {
@@ -14062,15 +13610,9 @@
         }
       }
     },
-    "Ops Skills" : {
-
-    },
-    "Ops Skills (%lld)" : {
-
-    },
-    "Ops skills & AI preferences" : {
-
-    },
+    "Ops Skills" : {},
+    "Ops Skills (%lld)" : {},
+    "Ops skills & AI preferences" : {},
     "option.copy-on-select.clipboard" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -14491,21 +14033,11 @@
         }
       }
     },
-    "Package & Security Updates" : {
-
-    },
-    "Pair" : {
-
-    },
-    "Pair Ghost Remote" : {
-
-    },
-    "Pair Manually" : {
-
-    },
-    "Paired Devices" : {
-
-    },
+    "Package & Security Updates" : {},
+    "Pair" : {},
+    "Pair Ghost Remote" : {},
+    "Pair Manually" : {},
+    "Paired Devices" : {},
     "palette.color_field" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -14607,9 +14139,7 @@
         }
       }
     },
-    "Passphrase must be at least 4 characters." : {
-
-    },
+    "Passphrase must be at least 4 characters." : {},
     "Password" : {
       "localizations" : {
         "en" : {
@@ -14690,12 +14220,8 @@
         }
       }
     },
-    "Pause" : {
-
-    },
-    "Paused" : {
-
-    },
+    "Pause" : {},
+    "Paused" : {},
     "peak %@" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -14713,9 +14239,7 @@
         }
       }
     },
-    "Performance" : {
-
-    },
+    "Performance" : {},
     "Pick several servers and open a terminal on each" : {
       "localizations" : {
         "en" : {
@@ -14732,18 +14256,10 @@
         }
       }
     },
-    "PID" : {
-
-    },
-    "Pin" : {
-
-    },
-    "Pin to current chat" : {
-
-    },
-    "Pinpoint top CPU/memory consumers, zombie processes, swap thrashing, and I/O wait hotspots." : {
-
-    },
+    "PID" : {},
+    "Pin" : {},
+    "Pin to current chat" : {},
+    "Pinpoint top CPU/memory consumers, zombie processes, swap thrashing, and I/O wait hotspots." : {},
     "placeholder.choose_font" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -14812,9 +14328,7 @@
         }
       }
     },
-    "Please enter an API key first." : {
-
-    },
+    "Please enter an API key first." : {},
     "Port" : {
       "localizations" : {
         "en" : {
@@ -14864,9 +14378,7 @@
         }
       }
     },
-    "Port Forwards" : {
-
-    },
+    "Port Forwards" : {},
     "Port forwards through it stop working." : {
       "localizations" : {
         "en" : {
@@ -14883,12 +14395,8 @@
         }
       }
     },
-    "Presets" : {
-
-    },
-    "Press Return" : {
-
-    },
+    "Presets" : {},
+    "Press Return" : {},
     "Preview" : {
       "localizations" : {
         "en" : {
@@ -15007,9 +14515,7 @@
         }
       }
     },
-    "Previous Match (⇧⌘G)" : {
-
-    },
+    "Previous Match (⇧⌘G)" : {},
     "Previous proxy: %@" : {
       "localizations" : {
         "en" : {
@@ -15043,12 +14549,8 @@
         }
       }
     },
-    "Private Cloud Compute" : {
-
-    },
-    "Private Cloud Compute is not ready yet. Check your network, iCloud sign-in, or app entitlement." : {
-
-    },
+    "Private Cloud Compute" : {},
+    "Private Cloud Compute is not ready yet. Check your network, iCloud sign-in, or app entitlement." : {},
     "Private key" : {
       "localizations" : {
         "en" : {
@@ -15247,9 +14749,7 @@
         }
       }
     },
-    "Provider" : {
-
-    },
+    "Provider" : {},
     "Proxy command" : {
       "localizations" : {
         "en" : {
@@ -15364,15 +14864,9 @@
         }
       }
     },
-    "Read Terminal Output" : {
-
-    },
-    "Reading agent history…" : {
-
-    },
-    "Reading live server metrics…" : {
-
-    },
+    "Read Terminal Output" : {},
+    "Reading agent history…" : {},
+    "Reading live server metrics…" : {},
     "Ready" : {
       "localizations" : {
         "en" : {
@@ -15486,9 +14980,7 @@
         }
       }
     },
-    "Recording activity…" : {
-
-    },
+    "Recording activity…" : {},
     "Refresh" : {
       "localizations" : {
         "en" : {
@@ -15505,15 +14997,9 @@
         }
       }
     },
-    "Regenerate" : {
-
-    },
-    "Relay" : {
-
-    },
-    "Relay Server" : {
-
-    },
+    "Regenerate" : {},
+    "Relay" : {},
+    "Relay Server" : {},
     "Release Notes" : {
       "localizations" : {
         "en" : {
@@ -15530,12 +15016,8 @@
         }
       }
     },
-    "Remote Device" : {
-
-    },
-    "Remove" : {
-
-    },
+    "Remote Device" : {},
+    "Remove" : {},
     "Remove from Menu Bar" : {
       "localizations" : {
         "en" : {
@@ -15552,9 +15034,7 @@
         }
       }
     },
-    "Remove Identity" : {
-
-    },
+    "Remove Identity" : {},
     "Remove it and stop syncing on this device." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -15572,9 +15052,7 @@
         }
       }
     },
-    "Remove Port Forward" : {
-
-    },
+    "Remove Port Forward" : {},
     "Remove port forward through %@" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -15592,9 +15070,7 @@
         }
       }
     },
-    "Remove Server" : {
-
-    },
+    "Remove Server" : {},
     "Remove server %@" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -15612,9 +15088,7 @@
         }
       }
     },
-    "Remove Snippet" : {
-
-    },
+    "Remove Snippet" : {},
     "Remove snippet %@" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -15649,15 +15123,9 @@
         }
       }
     },
-    "Removing server…" : {
-
-    },
-    "Removing snippet…" : {
-
-    },
-    "Removing SSH identity…" : {
-
-    },
+    "Removing server…" : {},
+    "Removing snippet…" : {},
+    "Removing SSH identity…" : {},
     "Rename" : {
       "localizations" : {
         "en" : {
@@ -15674,9 +15142,7 @@
         }
       }
     },
-    "Rename Conversation" : {
-
-    },
+    "Rename Conversation" : {},
     "Rename…" : {
       "localizations" : {
         "en" : {
@@ -15743,9 +15209,7 @@
         }
       }
     },
-    "Replace All" : {
-
-    },
+    "Replace All" : {},
     "Replace it with the one you are copying, or keep both and give the copy a new name?" : {
       "localizations" : {
         "en" : {
@@ -15858,15 +15322,9 @@
         }
       }
     },
-    "Requires macOS 26 or later. Configure a remote AI provider instead." : {
-
-    },
-    "Requires macOS 27 or later with Private Cloud Compute entitlement." : {
-
-    },
-    "Resend" : {
-
-    },
+    "Requires macOS 26 or later. Configure a remote AI provider instead." : {},
+    "Requires macOS 27 or later with Private Cloud Compute entitlement." : {},
+    "Resend" : {},
     "Resolving the SSH configuration exceeded the 60-second time limit." : {
       "localizations" : {
         "en" : {
@@ -15915,9 +15373,7 @@
         }
       }
     },
-    "Resume" : {
-
-    },
+    "Resume" : {},
     "Retrans" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -16048,15 +15504,9 @@
         }
       }
     },
-    "Run a fleet health check across my servers: summarize CPU, memory, disk usage, load average, and flag any anomalies." : {
-
-    },
-    "Run Command" : {
-
-    },
-    "Run network diagnostics across my servers: check TCP socket states, interface packet drops, and DNS resolvers." : {
-
-    },
+    "Run a fleet health check across my servers: summarize CPU, memory, disk usage, load average, and flag any anomalies." : {},
+    "Run Command" : {},
+    "Run network diagnostics across my servers: check TCP socket states, interface packet drops, and DNS resolvers." : {},
     "Run on %lld servers" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -16141,12 +15591,8 @@
         }
       }
     },
-    "Run Snippet" : {
-
-    },
-    "Run SSH Command" : {
-
-    },
+    "Run Snippet" : {},
+    "Run SSH Command" : {},
     "Run…" : {
       "localizations" : {
         "en" : {
@@ -16179,24 +15625,12 @@
         }
       }
     },
-    "Running %@…" : {
-
-    },
-    "Running command on servers…" : {
-
-    },
-    "Running saved snippet…" : {
-
-    },
-    "Runs a shell command on a saved server over SSH and returns its output." : {
-
-    },
-    "Runs on Apple's Private Cloud Compute with end-to-end privacy and no API key required." : {
-
-    },
-    "Runs on device with no API key required." : {
-
-    },
+    "Running %@…" : {},
+    "Running command on servers…" : {},
+    "Running saved snippet…" : {},
+    "Runs a shell command on a saved server over SSH and returns its output." : {},
+    "Runs on Apple's Private Cloud Compute with end-to-end privacy and no API key required." : {},
+    "Runs on device with no API key required." : {},
     "s" : {
       "localizations" : {
         "en" : {
@@ -16213,9 +15647,7 @@
         }
       }
     },
-    "Sampling sockets…" : {
-
-    },
+    "Sampling sockets…" : {},
     "Save" : {
       "localizations" : {
         "en" : {
@@ -16281,9 +15713,7 @@
         }
       }
     },
-    "Save Changes" : {
-
-    },
+    "Save Changes" : {},
     "Save snippet %@" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -16350,9 +15780,7 @@
         }
       }
     },
-    "Saved hosts, SSH keys, passwords, and known_hosts entries." : {
-
-    },
+    "Saved hosts, SSH keys, passwords, and known_hosts entries." : {},
     "Saved servers or identities changed. Preview again before importing." : {
       "localizations" : {
         "en" : {
@@ -16386,9 +15814,7 @@
         }
       }
     },
-    "Saving snippet…" : {
-
-    },
+    "Saving snippet…" : {},
     "Saving without credentials requires explicit acknowledgement." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -16423,9 +15849,7 @@
         }
       }
     },
-    "Scanning local network for _ighostvt._tcp hosts…" : {
-
-    },
+    "Scanning local network for _ighostvt._tcp hosts…" : {},
     "Search" : {
       "localizations" : {
         "en" : {
@@ -16442,9 +15866,7 @@
         }
       }
     },
-    "Search chats" : {
-
-    },
+    "Search chats" : {},
     "Search fonts" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -16527,9 +15949,7 @@
         }
       }
     },
-    "Search skills" : {
-
-    },
+    "Search skills" : {},
     "Search snippets" : {
       "localizations" : {
         "en" : {
@@ -16699,15 +16119,9 @@
         }
       }
     },
-    "Security" : {
-
-    },
-    "Security & SSH Audit" : {
-
-    },
-    "Security & SSH Baseline" : {
-
-    },
+    "Security" : {},
+    "Security & SSH Audit" : {},
+    "Security & SSH Baseline" : {},
     "Select All" : {
       "localizations" : {
         "en" : {
@@ -16740,9 +16154,7 @@
         }
       }
     },
-    "Select at least one category to export." : {
-
-    },
+    "Select at least one category to export." : {},
     "Select host" : {
       "localizations" : {
         "en" : {
@@ -16775,9 +16187,7 @@
         }
       }
     },
-    "Select Hosts" : {
-
-    },
+    "Select Hosts" : {},
     "Select importable hosts" : {
       "localizations" : {
         "en" : {
@@ -16794,15 +16204,9 @@
         }
       }
     },
-    "Selected" : {
-
-    },
-    "Selected AI provider was not found. Choose one in AI Providers." : {
-
-    },
-    "Send Input to Terminal" : {
-
-    },
+    "Selected" : {},
+    "Selected AI provider was not found. Choose one in AI Providers." : {},
+    "Send Input to Terminal" : {},
     "Send SIG%@ to %lld?" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -16820,12 +16224,8 @@
         }
       }
     },
-    "Send SIGTERM (kill)" : {
-
-    },
-    "Sends text to an active Tamio terminal session." : {
-
-    },
+    "Send SIGTERM (kill)" : {},
+    "Sends text to an active Tamio terminal session." : {},
     "Separate light and dark themes" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -16843,9 +16243,7 @@
         }
       }
     },
-    "Series" : {
-
-    },
+    "Series" : {},
     "server" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -16928,9 +16326,7 @@
         }
       }
     },
-    "Servers & SSH credentials" : {
-
-    },
+    "Servers & SSH credentials" : {},
     "Servers can't be shown" : {
       "localizations" : {
         "en" : {
@@ -16979,9 +16375,7 @@
         }
       }
     },
-    "Service & Crash Triage" : {
-
-    },
+    "Service & Crash Triage" : {},
     "Sessions" : {
       "localizations" : {
         "en" : {
@@ -19536,9 +18930,7 @@
         }
       }
     },
-    "Show or hide the sidebar (⌃⌘S)" : {
-
-    },
+    "Show or hide the sidebar (⌃⌘S)" : {},
     "Show or hide the snippets panel (⌥⌘S)" : {
       "localizations" : {
         "en" : {
@@ -19796,9 +19188,7 @@
         }
       }
     },
-    "Snippets & port forwards" : {
-
-    },
+    "Snippets & port forwards" : {},
     "Socket" : {
       "localizations" : {
         "en" : {
@@ -19997,9 +19387,7 @@
         }
       }
     },
-    "SSH Keys" : {
-
-    },
+    "SSH Keys" : {},
     "SSH keys you can use on any server, as any user." : {
       "localizations" : {
         "en" : {
@@ -20064,9 +19452,7 @@
         }
       }
     },
-    "Start Port Forward" : {
-
-    },
+    "Start Port Forward" : {},
     "Start port forward through %@" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -20101,9 +19487,7 @@
         }
       }
     },
-    "Startup Command" : {
-
-    },
+    "Startup Command" : {},
     "Startup snippet" : {
       "localizations" : {
         "en" : {
@@ -20184,9 +19568,7 @@
         }
       }
     },
-    "Stop Port Forward" : {
-
-    },
+    "Stop Port Forward" : {},
     "Stop port forward through %@" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -20467,9 +19849,7 @@
         }
       }
     },
-    "Tamio AI Fleet Assistant" : {
-
-    },
+    "Tamio AI Fleet Assistant" : {},
     "Tamio could not read its key from the keychain, so nothing is saved or synced." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -20619,15 +19999,9 @@
         }
       }
     },
-    "Target Servers" : {
-
-    },
-    "Targets: %@" : {
-
-    },
-    "TCP / UDP" : {
-
-    },
+    "Target Servers" : {},
+    "Targets: %@" : {},
+    "TCP / UDP" : {},
     "Teaches an agent the rules: read a server's activity first, run through Tamio, report what it does by other means." : {
       "localizations" : {
         "en" : {
@@ -20708,15 +20082,24 @@
         }
       }
     },
-    "Terminal Session" : {
-
-    },
+    "Terminal Session" : {},
     "Test Connection" : {
-
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Test Connection"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "测试连接"
+          }
+        }
+      }
     },
-    "Text" : {
-
-    },
+    "Text" : {},
     "Text Size" : {
       "localizations" : {
         "en" : {
@@ -20781,9 +20164,7 @@
         }
       }
     },
-    "The AI provider returned an unreadable response." : {
-
-    },
+    "The AI provider returned an unreadable response." : {},
     "The connection goes through this command instead of directly to the address. %h is the address and %p the port. Leave empty to connect directly." : {
       "localizations" : {
         "en" : {
@@ -21184,12 +20565,8 @@
         }
       }
     },
-    "The selected server could not be found." : {
-
-    },
-    "The selected terminal session is no longer open." : {
-
-    },
+    "The selected server could not be found." : {},
+    "The selected terminal session is no longer open." : {},
     "The server did not accept any key from the SSH agent as %@." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -21678,15 +21055,9 @@
         }
       }
     },
-    "Thinking Process" : {
-
-    },
-    "Thinking…" : {
-
-    },
-    "This build is signed without Apple's managed Private Cloud Compute entitlement." : {
-
-    },
+    "Thinking Process" : {},
+    "Thinking…" : {},
+    "This build is signed without Apple's managed Private Cloud Compute entitlement." : {},
     "This configuration requires trust and may run local commands. Resolved settings are a snapshot, not live OpenSSH rules." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -21737,12 +21108,8 @@
         }
       }
     },
-    "This device does not support Apple Intelligence Private Cloud Compute." : {
-
-    },
-    "This device does not support Apple Intelligence. Configure a remote AI provider instead." : {
-
-    },
+    "This device does not support Apple Intelligence Private Cloud Compute." : {},
+    "This device does not support Apple Intelligence. Configure a remote AI provider instead." : {},
     "This does not look like a private key: it starts with -----BEGIN … PRIVATE KEY-----." : {
       "localizations" : {
         "en" : {
@@ -21776,12 +21143,8 @@
         }
       }
     },
-    "This file is not a valid iGhostVT relay configuration (.vtrpsc)." : {
-
-    },
-    "This file is not a valid Tamio backup." : {
-
-    },
+    "This file is not a valid iGhostVT relay configuration (.vtrpsc)." : {},
+    "This file is not a valid Tamio backup." : {},
     "This file isn't UTF-8 text, so it can't be edited here. Download it instead." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -21883,12 +21246,8 @@
         }
       }
     },
-    "This relay configuration file is damaged or missing required fields." : {
-
-    },
-    "This relay configuration uses an unsupported version." : {
-
-    },
+    "This relay configuration file is damaged or missing required fields." : {},
+    "This relay configuration uses an unsupported version." : {},
     "This server is already in the menu bar" : {
       "localizations" : {
         "en" : {
@@ -22002,15 +21361,9 @@
         }
       }
     },
-    "Time" : {
-
-    },
-    "Timeout (seconds)" : {
-
-    },
-    "TLS Certificate Expiry" : {
-
-    },
+    "Time" : {},
+    "Timeout (seconds)" : {},
+    "TLS Certificate Expiry" : {},
     "To show a server in the menu bar, choose an identity for it first (Edit Server › Identity)" : {
       "localizations" : {
         "en" : {
@@ -22027,12 +21380,8 @@
         }
       }
     },
-    "Toggle Conversation History" : {
-
-    },
-    "Toggle Sidebar" : {
-
-    },
+    "Toggle Conversation History" : {},
+    "Toggle Sidebar" : {},
     "TOTAL" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -22050,9 +21399,7 @@
         }
       }
     },
-    "Transfer backup" : {
-
-    },
+    "Transfer backup" : {},
     "Transfer failed" : {
       "localizations" : {
         "en" : {
@@ -22167,9 +21514,7 @@
         }
       }
     },
-    "Turn on Apple Intelligence in System Settings to use Private Cloud Compute." : {
-
-    },
+    "Turn on Apple Intelligence in System Settings to use Private Cloud Compute." : {},
     "Turn on the SSH agent in 1Password › Settings › Developer. It asks you to approve each sign-in." : {
       "localizations" : {
         "en" : {
@@ -22287,12 +21632,8 @@
         }
       }
     },
-    "Unable to download SKILL.md" : {
-
-    },
-    "Unable to reach Apple Private Cloud Compute. Check your network connection and retry." : {
-
-    },
+    "Unable to download SKILL.md" : {},
+    "Unable to reach Apple Private Cloud Compute. Check your network connection and retry." : {},
     "Unit" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -22310,9 +21651,7 @@
         }
       }
     },
-    "Unit: %@" : {
-
-    },
+    "Unit: %@" : {},
     "Unknown" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -22414,21 +21753,11 @@
         }
       }
     },
-    "Unlock" : {
-
-    },
-    "Unlock Backup" : {
-
-    },
-    "Unpair" : {
-
-    },
-    "Unpin" : {
-
-    },
-    "Unpin from chat" : {
-
-    },
+    "Unlock" : {},
+    "Unlock Backup" : {},
+    "Unpair" : {},
+    "Unpin" : {},
+    "Unpin from chat" : {},
     "Unsupported" : {
       "localizations" : {
         "en" : {
@@ -22510,12 +21839,8 @@
         }
       }
     },
-    "Update Server" : {
-
-    },
-    "Update Snippet" : {
-
-    },
+    "Update Server" : {},
+    "Update Snippet" : {},
     "Updates" : {
       "localizations" : {
         "en" : {
@@ -22549,12 +21874,8 @@
         }
       }
     },
-    "Updating port forward…" : {
-
-    },
-    "Updating server…" : {
-
-    },
+    "Updating port forward…" : {},
+    "Updating server…" : {},
     "Upload" : {
       "localizations" : {
         "en" : {
@@ -22571,9 +21892,7 @@
         }
       }
     },
-    "Upload / Download" : {
-
-    },
+    "Upload / Download" : {},
     "Upload Completed" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -22657,9 +21976,7 @@
         }
       }
     },
-    "Use" : {
-
-    },
+    "Use" : {},
     "Use ~/.ssh/config" : {
       "localizations" : {
         "en" : {
@@ -22676,9 +21993,7 @@
         }
       }
     },
-    "Use the \"%@\" ops skill to inspect my target servers and summarize findings." : {
-
-    },
+    "Use the \"%@\" ops skill to inspect my target servers and summarize findings." : {},
     "Use the SSH agent this host names (%@)" : {
       "localizations" : {
         "en" : {
@@ -22828,9 +22143,7 @@
         }
       }
     },
-    "Validate Nginx/Caddy configs, inspect recent 5xx errors and upstream timeouts across web nodes." : {
-
-    },
+    "Validate Nginx/Caddy configs, inspect recent 5xx errors and upstream timeouts across web nodes." : {},
     "Value" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -23182,8 +22495,678 @@
         }
       }
     },
-    "zxfccmm4/tamio on GitHub (forked from missuo/tamio)" : {
-
+    "zxfccmm4/tamio on GitHub (forked from missuo/tamio)" : {},
+    "Cloud Sync" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloud Sync"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "云同步"
+          }
+        }
+      }
+    },
+    "Sync Service" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sync Service"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "同步服务"
+          }
+        }
+      }
+    },
+    "iCloud" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud"
+          }
+        }
+      }
+    },
+    "Cloudflare R2" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloudflare R2"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloudflare R2"
+          }
+        }
+      }
+    },
+    "Uses Apple iCloud Key-Value Store (requires an iCloud-signed build)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uses Apple iCloud Key-Value Store (requires an iCloud-signed build)."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 Apple iCloud 键值存储（需要带 iCloud 权限的签名版本）。"
+          }
+        }
+      }
+    },
+    "Uses your own Cloudflare R2 bucket without requiring iCloud signing." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uses your own Cloudflare R2 bucket without requiring iCloud signing."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用你自己的 Cloudflare R2 存储桶进行端到端加密同步，无需 iCloud 签名权限。"
+          }
+        }
+      }
+    },
+    "S3 API endpoint, bucket, and R2 API token credentials. Encrypted locally before upload." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "S3 API endpoint, bucket, and R2 API token credentials. Encrypted locally before upload."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "填写 S3 API 端点、存储桶及 R2 API 令牌凭据。数据会在本地加密后再上传。"
+          }
+        }
+      }
+    },
+    "Endpoint" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Endpoint"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "端点 (Endpoint)"
+          }
+        }
+      }
+    },
+    "Account ID or https://<account_id>.r2.cloudflarestorage.com" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Account ID or https://<account_id>.r2.cloudflarestorage.com"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可填写 Account ID 或完整 S3 Endpoint URL"
+          }
+        }
+      }
+    },
+    "Bucket" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bucket"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "存储桶 (Bucket)"
+          }
+        }
+      }
+    },
+    "Object Key" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Object Key"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "对象路径 (Object Key)"
+          }
+        }
+      }
+    },
+    "Access Key ID" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Access Key ID"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Access Key ID"
+          }
+        }
+      }
+    },
+    "Secret Access Key" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Secret Access Key"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Secret Access Key"
+          }
+        }
+      }
+    },
+    "Configuration saved." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configuration saved."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "配置已保存。"
+          }
+        }
+      }
+    },
+    "Connected to Cloudflare R2 (bucket ready, no sync data yet)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connected to Cloudflare R2 (bucket ready, no sync data yet)."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已连接到 Cloudflare R2（存储桶可用，尚无同步数据）。"
+          }
+        }
+      }
+    },
+    "Connected to Cloudflare R2 (existing encrypted sync data found)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connected to Cloudflare R2 (existing encrypted sync data found)."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已连接到 Cloudflare R2（检测到已有加密同步数据）。"
+          }
+        }
+      }
+    },
+    "Sync with Cloudflare R2" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sync with Cloudflare R2"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通过 Cloudflare R2 同步"
+          }
+        }
+      }
+    },
+    "Data in Cloudflare R2" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data in Cloudflare R2"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloudflare R2 中的数据"
+          }
+        }
+      }
+    },
+    "Delete what Tamio keeps in Cloudflare R2?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete what Tamio keeps in Cloudflare R2?"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "要删除 Tamio 保存在 Cloudflare R2 中的数据吗？"
+          }
+        }
+      }
+    },
+    "%@ — enter it on your other devices." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ — enter it on your other devices."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ — 请在其他设备上输入此口令。"
+          }
+        }
+      }
+    },
+    "Enter this passphrase on your other devices to decrypt synced data." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter this passphrase on your other devices to decrypt synced data."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在其他设备上输入此口令即可解密同步数据。"
+          }
+        }
+      }
+    },
+    "Everything is encrypted on this device before it is uploaded to your Cloudflare R2 bucket, under a passphrase only your devices know." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Everything is encrypted on this device before it is uploaded to your Cloudflare R2 bucket, under a passphrase only your devices know."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "所有内容在离开此设备前都会用只有你的设备知道的口令进行端到端加密，再上传至你的 Cloudflare R2 存储桶。"
+          }
+        }
+      }
+    },
+    "The passphrase on this device does not open what is in Cloudflare R2. Enter the one your other device uses, or replace what is stored with this device's data." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The passphrase on this device does not open what is in Cloudflare R2. Enter the one your other device uses, or replace what is stored with this device's data."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此设备上的口令无法打开 Cloudflare R2 中的数据。请输入你在其他设备上使用的口令，或用此设备的数据替换已存储的内容。"
+          }
+        }
+      }
+    },
+    "What is in Cloudflare R2 cannot be read. Replace it with this device's data to go on." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What is in Cloudflare R2 cannot be read. Replace it with this device's data to go on."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法读取 Cloudflare R2 中的内容。请用此设备的数据替换它以继续。"
+          }
+        }
+      }
+    },
+    "Cloudflare R2 already holds data from one of your devices. Enter the passphrase you chose there." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloudflare R2 already holds data from one of your devices. Enter the passphrase you chose there."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloudflare R2 中已有来自你某台设备的数据。请输入你在那台设备上设置的口令。"
+          }
+        }
+      }
+    },
+    "What is in Cloudflare R2 is replaced with this device's servers and identities, encrypted with the new passphrase. Your other devices will ask for it." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What is in Cloudflare R2 is replaced with this device's servers and identities, encrypted with the new passphrase. Your other devices will ask for it."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloudflare R2 中的内容将被替换为此设备的服务器和身份凭据，并使用新口令加密。你的其他设备会提示输入该口令。"
+          }
+        }
+      }
+    },
+    "The data in Cloudflare R2 could not be removed: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The data in Cloudflare R2 could not be removed: %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法移除 Cloudflare R2 中的数据：%@"
+          }
+        }
+      }
+    },
+    "What is in Cloudflare R2 was written by a newer version of Tamio. Update Tamio on this device." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What is in Cloudflare R2 was written by a newer version of Tamio. Update Tamio on this device."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloudflare R2 中的数据是由更新版本的 Tamio 写入的。请更新此设备上的 Tamio。"
+          }
+        }
+      }
+    },
+    "There is more to sync than the remote store allows (%lld MB)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "There is more to sync than the remote store allows (%lld MB)."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "要同步的数据超过了远端存储限制（%lld MB）。"
+          }
+        }
+      }
+    },
+    "Another device updated the remote sync data at the same time." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Another device updated the remote sync data at the same time."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "另一台设备同时更新了远端同步数据，请重试。"
+          }
+        }
+      }
+    },
+    "Remote storage returned HTTP %lld." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remote storage returned HTTP %lld."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "远端存储返回 HTTP %lld。"
+          }
+        }
+      }
+    },
+    "Enter your Cloudflare R2 Endpoint or Account ID." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter your Cloudflare R2 Endpoint or Account ID."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请填写 Cloudflare R2 Endpoint 或 Account ID。"
+          }
+        }
+      }
+    },
+    "Enter your Cloudflare R2 Access Key ID." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter your Cloudflare R2 Access Key ID."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请填写 Cloudflare R2 Access Key ID。"
+          }
+        }
+      }
+    },
+    "Enter your Cloudflare R2 Secret Access Key." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter your Cloudflare R2 Secret Access Key."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请填写 Cloudflare R2 Secret Access Key。"
+          }
+        }
+      }
+    },
+    "Enter your Cloudflare R2 Bucket name." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter your Cloudflare R2 Bucket name."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请填写 Cloudflare R2 Bucket 名称。"
+          }
+        }
+      }
+    },
+    "Invalid Cloudflare R2 Endpoint URL." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invalid Cloudflare R2 Endpoint URL."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloudflare R2 Endpoint URL 格式无效。"
+          }
+        }
+      }
+    },
+    "Enter an Object Key for the encrypted sync file." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter an Object Key for the encrypted sync file."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请填写加密同步文件的 Object Key。"
+          }
+        }
+      }
+    },
+    "Invalid Cloudflare R2 Object Key." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invalid Cloudflare R2 Object Key."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloudflare R2 Object Key 无效。"
+          }
+        }
+      }
+    },
+    "Invalid request URL for R2 signing." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invalid request URL for R2 signing."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用于 R2 签名的请求 URL 无效。"
+          }
+        }
+      }
+    },
+    "Cloudflare R2 credentials are incomplete." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloudflare R2 credentials are incomplete."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloudflare R2 凭据不完整。"
+          }
+        }
+      }
+    },
+    "Bucket not found — check Endpoint and Bucket name." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bucket not found — check Endpoint and Bucket name."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未找到存储桶，请检查 Endpoint 和 Bucket 名称。"
+          }
+        }
+      }
+    },
+    "Unexpected non-HTTP response from remote storage." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unexpected non-HTTP response from remote storage."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "远端存储返回了非 HTTP 响应。"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

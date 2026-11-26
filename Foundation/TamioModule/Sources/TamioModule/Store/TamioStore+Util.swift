@@ -67,6 +67,7 @@ public extension TamioStore {
         case openInterfaceAutomatically
         case syncPassphrase
         case syncState
+        case r2SyncConfig
     }
 
     /// Nil means one of two things: nothing was ever stored, or what was
